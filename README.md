@@ -76,5 +76,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+**Husanboy**
+GitHub: [@sultonovhusanboy909-hub](https://github.com/your-username)
