@@ -1,4 +1,4 @@
-# ci-cd-journey# Project ci cd journey
+# ci-cd-journey
 
 Short one-line description of what your project does.
 
